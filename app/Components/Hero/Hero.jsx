@@ -31,16 +31,13 @@ const Hero = () => {
           <div className="relative w-full h-full rounded-full border-2 border-zinc-800 overflow-hidden bg-zinc-900 shadow-2xl">
             {/* আপনার ছবি এখানে যোগ করবেন */}
             <Image
-              src="/profilepic.png" // public ফোল্ডারে আপনার ছবি রেখে এখানে পাথ দিন
+              src="/profilepic.png"
               alt="Shakibul Islam"
               fill
               className="object-cover"
               priority
               sizes="(max-width: 768px) 256px, 384px"
             />
-
-            {/* যদি ছবি না থাকে তবে HeroAni ব্যবহার করতে পারেন */}
-            {/* <HeroAni /> */}
           </div>
         </div>
       </div>

@@ -28,12 +28,13 @@ const projects = [
 
   {
     id: 3,
-    title: "Chat App",
-    description: "A real-time messaging application.",
+    title: "Horizon",
+    description:
+      "Horizone is a modern, global marketplace designed to connect buyers and sellers seamlessly across the world. Built with integrated payment handling and a real-time AI customer assistant, Horizone offers an intelligent, secure, and intuitive cross-border shopping experience.",
     techStack: "Next.js, Web Socket, Tailwind",
-    image: "https://your-image-url-here.png",
-    liveLink: "https://chat-app-ashen-theta-53.vercel.app",
-    githubLink: "https://github.com/shakibul-islam-Dev/ChatApp",
+    image: "/Horizon.png",
+    liveLink: "https://horizon-client-eight.vercel.app",
+    githubLink: "https://github.com/shakibul-islam-Dev/horizon_client",
   },
 ];
 
