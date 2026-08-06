@@ -22,7 +22,7 @@ const ContactInfo = () => {
     {
       id: 3,
       title: "WhatsApp",
-      value: "Message me on WhatsApp",
+      value: "+880 1617897307",
       link: "https://wa.me/8801617897307",
       icon: <MessageCircle className="w-6 h-6 text-emerald-500" />,
       bg: "bg-emerald-500/10",
@@ -30,14 +30,14 @@ const ContactInfo = () => {
   ];
 
   return (
-    <section className="py-16 md:py-24 px-4 md:px-6 bg-black" id="contact">
+    <section className="py-16 md:py-24 px-4 md:px-6 bg-zinc-300" id="contact">
       <div className="max-w-5xl mx-auto text-center">
         {/* Heading */}
-        <h2 className="text-3xl md:text-4xl font-bold mb-4 bg-linear-to-r from-white to-zinc-500 bg-clip-text text-transparent">
+        <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4 bg-linear-to-r from-zinc-900 to-zinc-500 bg-clip-text text-transparent">
           Get In Touch
         </h2>
-        <p className="text-zinc-400 mb-12 max-w-lg mx-auto text-sm md:text-base">
-          I'm currently looking for new opportunities. Whether you have a
+        <p className="text-zinc-500 mb-12 max-w-lg mx-auto text-sm md:text-base">
+          I&apos;m currently looking for new opportunities. Whether you have a
           question or just want to say hi, my inbox is always open!
         </p>
 
@@ -49,7 +49,7 @@ const ContactInfo = () => {
               href={item.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="group p-8 rounded-3xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/50 transition-all duration-300 hover:-translate-y-2 flex flex-col items-center shadow-2xl"
+              className="group p-8 rounded-3xl border border-zinc-400 bg-zinc-300 hover:bg-zinc-200/60 transition-all duration-300 hover:-translate-y-2 flex flex-col items-center shadow-sm hover:shadow-xl"
             >
               {/* Icon Container */}
               <div
@@ -58,15 +58,15 @@ const ContactInfo = () => {
                 {item.icon}
               </div>
 
-              <h3 className="text-lg font-bold text-white mb-2">
+              <h3 className="font-heading text-lg font-bold text-zinc-900 mb-2">
                 {item.title}
               </h3>
 
-              <p className="text-zinc-400 text-sm mb-6 text-center break-all">
+              <p className="text-zinc-500 text-sm mb-6 text-center break-all">
                 {item.value}
               </p>
 
-              <span className="flex items-center gap-2 text-xs font-bold text-blue-500 uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+              <span className="flex items-center gap-2 text-xs font-bold text-blue-600 uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
                 Connect Now <ExternalLink className="w-3 h-3" />
               </span>
             </a>

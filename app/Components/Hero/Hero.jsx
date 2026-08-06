@@ -7,14 +7,14 @@ import HeroText from "./HeroText";
 const HeroAni = dynamic(() => import("./HeroAni"), {
   ssr: false,
   loading: () => (
-    <div className="w-full h-64 bg-zinc-900 animate-pulse rounded-full" />
+    <div className="w-full h-64 bg-zinc-300 animate-pulse rounded-full" />
   ),
 });
 
 const Hero = () => {
   return (
     <section
-      className="container mx-auto mt-15 bg-black min-h-[70vh] flex flex-col-reverse lg:flex-row items-center justify-between px-6 py-12 md:p-10 gap-10"
+      className="container mx-auto mt-15 bg-zinc-300 min-h-[70vh] flex flex-col-reverse lg:flex-row items-center justify-between px-6 py-12 md:p-10 gap-10"
       id="home"
     >
       {/* Left Side: Professional Intro & Designation */}
@@ -26,9 +26,9 @@ const Hero = () => {
       <div className="w-full lg:w-2/5 flex justify-center items-center">
         <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
           {/* প্রোফাইল পিকচার ফ্রেম */}
-          <div className="absolute inset-0 bg-linear-to-tr from-blue-600 to-purple-600 rounded-full blur-2xl opacity-20 animate-pulse" />
+          <div className="absolute inset-0 bg-linear-to-tr from-blue-600 to-purple-600 rounded-full blur-2xl opacity-10 animate-pulse" />
 
-          <div className="relative w-full h-full rounded-full border-2 border-zinc-800 overflow-hidden bg-zinc-900 shadow-2xl">
+          <div className="relative w-full h-full rounded-full border-2 border-zinc-400 overflow-hidden bg-zinc-300 shadow-2xl">
             {/* আপনার ছবি এখানে যোগ করবেন */}
             <Image
               src="/profilepic.png"

@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React from "react";
 import Html5Icon from "../ReactSvg/Html5Icon";
 import Css3Icon from "../ReactSvg/Css3Icon";
 import TailWindIcon from "../ReactSvg/TailWindIcon";
@@ -12,29 +12,21 @@ import JavaScriptIcon from "../ReactSvg/JavaScriptIcon";
 import MongoDbIcon from "../ReactSvg/MongoDb";
 
 const HeroAni = () => {
-  const [mounted, setMounted] = useState(false);
-
   const icons = [
     { component: <Html5Icon />, color: "text-orange-500", delay: "0s" },
     { component: <Css3Icon />, color: "text-blue-500", delay: "1.5s" },
     { component: <TailWindIcon />, color: "text-sky-400", delay: "3s" },
     { component: <JavaScriptIcon />, color: "text-yellow-400", delay: "0.5s" },
     { component: <ReactIcon />, color: "text-cyan-400", delay: "0.8s" },
-    { component: <Nextjs />, color: "text-white", delay: "2.2s" },
+    { component: <Nextjs />, color: "text-zinc-900", delay: "2.2s" },
     { component: <MongoDbIcon />, color: "text-green-500", delay: "1.2s" },
     { component: <NodejsIcon />, color: "text-green-600", delay: "1s" },
-    { component: <ExpressIcon />, color: "text-gray-400", delay: "4s" },
-    { component: <GithubIcon />, color: "text-white", delay: "2.5s" },
+    { component: <ExpressIcon />, color: "text-gray-500", delay: "4s" },
+    { component: <GithubIcon />, color: "text-zinc-900", delay: "2.5s" },
   ];
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  if (!mounted) return null;
-
   return (
-    <div className="relative w-full aspect-square md:aspect-video bg-black flex items-center justify-center overflow-hidden p-2">
+    <div className="relative w-full aspect-square md:aspect-video bg-zinc-300 flex items-center justify-center overflow-hidden p-2">
       <style
         dangerouslySetInnerHTML={{
           __html: `
@@ -69,9 +61,9 @@ const HeroAni = () => {
 
       {/* --- মাঝখানের লোগো (No Animation Here) --- */}
       <div className="absolute z-30 flex flex-col items-center justify-center pointer-events-none">
-        <div className="w-40 h-40 md:w-64 md:h-64 rounded-full bg-zinc-950/20 border border-white/5 flex items-center justify-center backdrop-blur-[2px]">
-          <span className="text-white/20 font-black text-6xl md:text-9xl italic select-none">
-            N
+        <div className="w-40 h-40 md:w-64 md:h-64 rounded-full bg-zinc-300 border border-zinc-400 flex items-center justify-center">
+          <span className="font-heading text-zinc-300 font-black text-6xl md:text-9xl italic select-none">
+            s
           </span>
         </div>
       </div>
@@ -113,7 +105,7 @@ const HeroAni = () => {
       </div>
 
       {/* Background Subtle Glow */}
-      <div className="absolute w-full h-full bg-blue-500/5 rounded-full blur-[150px] -z-10" />
+      <div className="absolute w-full h-full bg-blue-500/10 rounded-full blur-[150px] -z-10" />
     </div>
   );
 };

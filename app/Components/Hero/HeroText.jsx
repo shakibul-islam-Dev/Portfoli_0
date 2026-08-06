@@ -18,9 +18,9 @@ const HeroText = () => {
 
       {/* টাইপরাইটার হেডিং - Overlapping solve korar main area */}
       <div className="flex flex-col text-4xl md:text-6xl font-extrabold tracking-tight min-h-[140px] md:min-h-[180px] lg:min-h-[160px]">
-        <h1 className="text-white mb-2">Shakibul Islam</h1>
+        <h1 className="font-heading text-zinc-900 mb-2">Shakibul Islam</h1>
 
-        <span className="bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 bg-clip-text text-transparent block">
+        <span className="font-heading bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent block">
           <Typewriter
             options={{
               strings: [
@@ -44,7 +44,7 @@ const HeroText = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.5 }}
-        className="text-zinc-400 max-w-lg text-base md:text-lg leading-relaxed text-center lg:text-left pt-2"
+        className="text-zinc-600 max-w-lg text-base md:text-lg leading-relaxed text-center lg:text-left pt-2"
       >
         I specialize in building high-performance, pixel-perfect web
         applications that provide a seamless user experience. Based in Dhaka,
@@ -69,7 +69,7 @@ const HeroText = () => {
 
         <a
           href="#contact"
-          className="px-7 py-3.5 border border-zinc-700 text-white font-semibold rounded-xl hover:bg-zinc-800 transition-all active:scale-95"
+          className="px-7 py-3.5 border border-zinc-400 text-zinc-800 font-semibold rounded-xl hover:bg-zinc-200 transition-all active:scale-95"
         >
           Contact Me
         </a>

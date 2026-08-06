@@ -3,9 +3,50 @@ import { Button } from "@heroui/react";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import React, { useState, useEffect } from "react";
-import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { FaGithub, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import { IoLogoFacebook } from "react-icons/io5";
 import Logo from "../Animated/Logo";
+
+const SocialLinks = ({ className = "" }) => (
+  <ul className={`flex items-center gap-5 ${className}`}>
+    <li>
+      <Link
+        href="https://github.com/shakibul-islam-Dev"
+        target="_blank"
+        className="hover:text-blue-500 transition-colors text-zinc-600"
+      >
+        <FaGithub size={22} />
+      </Link>
+    </li>
+    <li>
+      <Link
+        href="https://www.linkedin.com/in/shakibul-islam-dev"
+        target="_blank"
+        className="hover:text-blue-500 transition-colors text-zinc-600"
+      >
+        <FaLinkedinIn size={22} />
+      </Link>
+    </li>
+    <li>
+      <Link
+        href="https://www.facebook.com/shakibulislam420"
+        target="_blank"
+        className="hover:text-blue-500 transition-colors text-zinc-600"
+      >
+        <IoLogoFacebook size={22} />
+      </Link>
+    </li>
+    <li>
+      <Link
+        href="https://wa.me/8801617897307"
+        target="_blank"
+        className="hover:text-green-500 transition-colors text-zinc-600"
+      >
+        <FaWhatsapp size={22} />
+      </Link>
+    </li>
+  </ul>
+);
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -44,40 +85,8 @@ const Navigation = () => {
     { name: "Contact", id: "contact" },
   ];
 
-  const SocialLinks = ({ className = "" }) => (
-    <ul className={`flex items-center gap-5 ${className}`}>
-      <li>
-        <Link
-          href="https://github.com/shakibul-islam-Dev"
-          target="_blank"
-          className="hover:text-blue-500 transition-colors"
-        >
-          <FaGithub size={22} />
-        </Link>
-      </li>
-      <li>
-        <Link
-          href="https://www.linkedin.com/in/shakibul-islam-dev"
-          target="_blank"
-          className="hover:text-blue-500 transition-colors"
-        >
-          <FaLinkedinIn size={22} />
-        </Link>
-      </li>
-      <li>
-        <Link
-          href="https://www.facebook.com/shakibulislam420"
-          target="_blank"
-          className="hover:text-blue-500 transition-colors"
-        >
-          <IoLogoFacebook size={22} />
-        </Link>
-      </li>
-    </ul>
-  );
-
   return (
-    <header className="fixed top-0 left-0 right-0 z-100 w-full bg-black/90 backdrop-blur-md border-b border-zinc-900 px-4">
+    <header className="fixed top-0 left-0 right-0 z-100 w-full bg-zinc-300 backdrop-blur-md border-b border-zinc-400 px-4">
       <nav className="container mx-auto flex items-center justify-between py-4">
         {/* Logo */}
         <div className="relative z-120">
@@ -85,7 +94,7 @@ const Navigation = () => {
         </div>
 
         {/* Desktop & Tablet Navigation */}
-        <div className="hidden md:flex items-center gap-8 text-white">
+        <div className="hidden md:flex items-center gap-8 text-zinc-700">
           <ul className="flex items-center gap-6 text-sm lg:text-base font-medium">
             {navLinks.map((link) => (
               <li key={link.id}>
@@ -100,8 +109,8 @@ const Navigation = () => {
           </ul>
 
           {/* Social Icons - Desktop & Tablet */}
-          <div className="border-l border-zinc-800 pl-6">
-            <SocialLinks className="text-white" />
+          <div className="border-l border-zinc-400 pl-6">
+            <SocialLinks className="text-zinc-600" />
           </div>
         </div>
 
@@ -111,7 +120,7 @@ const Navigation = () => {
             isIconOnly
             variant="light"
             onClick={toggleMenu}
-            className="text-white min-w-10 w-10 h-10"
+            className="text-zinc-700 min-w-10 w-10 h-10"
           >
             {isOpen ? <X size={28} /> : <Menu size={28} />}
           </Button>
@@ -119,11 +128,11 @@ const Navigation = () => {
 
         {/* Mobile Full Screen Menu */}
         <div
-          className={`fixed inset-0 h-screen w-full bg-black flex flex-col items-center justify-center transition-all duration-500 z-[110] ${
+          className={`fixed inset-0 h-screen w-full bg-zinc-300 flex flex-col items-center justify-center transition-all duration-500 z-[110] ${
             isOpen ? "translate-x-0 opacity-100" : "translate-x-full opacity-0"
           }`}
         >
-          <ul className="flex flex-col items-center gap-8 text-3xl font-bold text-white">
+          <ul className="flex flex-col items-center gap-8 text-3xl font-bold text-zinc-800">
             {navLinks.map((link) => (
               <li key={link.id}>
                 <button
@@ -138,7 +147,7 @@ const Navigation = () => {
 
           {/* Social Icons - Mobile */}
           <div className="mt-12">
-            <SocialLinks className="text-white text-3xl gap-10" />
+            <SocialLinks className="text-zinc-600 text-3xl gap-10" />
           </div>
         </div>
       </nav>
