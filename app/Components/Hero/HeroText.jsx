@@ -25,9 +25,10 @@ const HeroText = () => {
             options={{
               strings: [
                 "Frontend Developer",
-                "MERN Stack Specialist",
-                "React & Next.js Expert",
-                "Tech Enthusiast",
+                "Backend Developer",
+                "Full Stack Developer",
+                "React.js Developer",
+                "Next.js Developer",
               ],
               autoStart: true,
               loop: true,
