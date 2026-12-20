@@ -48,34 +48,55 @@
 }
 
 :root {
-  /* লাইট থিম - নরম ধূসর, চোখে আরামদায়ক */
-  --background: oklch(0.867 0 0);
-  --foreground: oklch(0.205 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.205 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.205 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.87 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.87 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.87 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.205 0 0 / 14%);
-  --input: oklch(0.205 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.915 0 0);
-  --sidebar-foreground: oklch(0.205 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.87 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.205 0 0 / 14%);
-  --sidebar-ring: oklch(0.556 0 0);
+  /* Material 3 inspired dark theme */
+  --md-sys-color-primary: #c4c7ff;
+  --md-sys-color-on-primary: #292d59;
+  --md-sys-color-primary-container: #414580;
+  --md-sys-color-on-primary-container: #dee0ff;
+  --md-sys-color-secondary: #c5c6e9;
+  --md-sys-color-on-secondary: #2e3046;
+  --md-sys-color-secondary-container: #444663;
+  --md-sys-color-on-secondary-container: #e1e2ff;
+  --md-sys-color-tertiary: #ffc2df;
+  --md-sys-color-on-tertiary: #5d2543;
+  --md-sys-color-tertiary-container: #7d3a5f;
+  --md-sys-color-on-tertiary-container: #ffd9ea;
+  --md-sys-color-surface: #111318;
+  --md-sys-color-surface-container: #1b1e24;
+  --md-sys-color-surface-container-high: #262930;
+  --md-sys-color-on-surface: #e3e2e6;
+  --md-sys-color-on-surface-variant: #c3c5d2;
+  --md-sys-color-outline: #8d909c;
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-shadow: #000000;
+
+  --background: var(--md-sys-color-surface);
+  --foreground: var(--md-sys-color-on-surface);
+  --card: color-mix(in srgb, var(--md-sys-color-surface-container) 88%, transparent);
+  --card-foreground: var(--md-sys-color-on-surface);
+  --popover: color-mix(in srgb, var(--md-sys-color-surface-container-high) 94%, transparent);
+  --popover-foreground: var(--md-sys-color-on-surface);
+  --primary: var(--md-sys-color-primary);
+  --primary-foreground: var(--md-sys-color-on-primary);
+  --secondary: var(--md-sys-color-secondary-container);
+  --secondary-foreground: var(--md-sys-color-on-secondary-container);
+  --muted: var(--md-sys-color-surface-container-high);
+  --muted-foreground: var(--md-sys-color-on-surface-variant);
+  --accent: var(--md-sys-color-tertiary);
+  --accent-foreground: var(--md-sys-color-on-tertiary);
+  --destructive: var(--md-sys-color-error);
+  --border: color-mix(in srgb, var(--md-sys-color-outline) 22%, transparent);
+  --input: color-mix(in srgb, var(--md-sys-color-outline) 28%, transparent);
+  --ring: var(--md-sys-color-primary);
+  --radius: 1rem;
+  --sidebar: var(--md-sys-color-surface-container);
+  --sidebar-foreground: var(--md-sys-color-on-surface);
+  --sidebar-primary: var(--md-sys-color-primary);
+  --sidebar-primary-foreground: var(--md-sys-color-on-primary);
+  --sidebar-accent: var(--md-sys-color-secondary-container);
+  --sidebar-accent-foreground: var(--md-sys-color-on-secondary-container);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--md-sys-color-primary);
 }
 
 @layer base {
@@ -87,11 +108,56 @@
 
   html,
   body {
-    background-color: oklch(0.867 0 0) !important;
     @apply bg-background text-foreground;
     min-height: 100vh;
     margin: 0;
     padding: 0;
     scroll-behavior: smooth;
+  }
+
+  body {
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(65, 69, 128, 0.45), transparent 32rem),
+      radial-gradient(circle at 88% 18%, rgba(68, 70, 99, 0.35), transparent 30rem),
+      radial-gradient(circle at 50% 92%, rgba(125, 58, 95, 0.25), transparent 36rem),
+      linear-gradient(160deg, #0d0f14 0%, #111318 48%, #0b0d11 100%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }

@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Shakibul Islam — Portfolio
+
+A modular Next.js portfolio with a CMS-ready content layer, mock contact handler, and an in-app integration guide.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
+cp .env.example .env.local
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Backend / API integration docs
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The full integration guide lives at **[/docs](http://localhost:3000/docs)** in the running app. It covers:
 
-## Learn More
+- Environment variables (`.env.local`)
+- Content API contract (`GET /content`)
+- Contact API contract (`POST /contact`)
+- Local mock modes and fallbacks
+- Debugging with `/api/health`, `/api/cms/[...path]`, and `DEBUG_API=true`
 
-To learn more about Next.js, take a look at the following resources:
+No backend is required to run the site. Without one, content comes from `lib/content/local.ts` and contact submissions are handled by the mock endpoint at `app/api/contact/route.ts`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `/` — Home
+- `/services` — Services
+- `/skills` — Skills
+- `/works` — Selected work
+- `/experience` — Experience
+- `/about` — About
+- `/resume` — Resume
+- `/contact` — Contact form
+- `/docs` — Backend integration docs
 
-## Deploy on Vercel
+## Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pnpm dev        # Development server
+pnpm build      # Production build
+pnpm start      # Start production server
+pnpm lint       # ESLint
+pnpm typecheck  # TypeScript check
+```
