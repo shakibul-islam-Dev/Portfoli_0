@@ -60,7 +60,7 @@ export const localContent: SiteContent = {
     },
     {
       category: "Backend & data",
-      items: ["Node.js", "Express.js", "REST APIs", "MongoDB", "ASP.NET basics"],
+      items: ["Node.js", "Express.js", "REST APIs", "MongoDB"],
     },
     {
       category: "Tools & workflow",
@@ -115,16 +115,16 @@ export const localContent: SiteContent = {
   ],
   experience: [
     {
-      role: "Frontend / Full Stack Developer",
-      company: "Aerosol IO Limited",
+      role: "Full Stack Developer",
+      company: "Current Role",
       period: "Current",
       location: "Bangladesh",
       description:
-        "Working across interface and server-side delivery on business web applications, with a focus on carrying frontend quality through the whole stack.",
+        "Working across interface and API delivery on business web applications, with a focus on reusable UI and connected data flow.",
       highlights: [
-        "ASP.NET full stack work",
+        "Full stack feature delivery",
         "Business application features",
-        "Interface-to-server delivery",
+        "Interface-to-API delivery",
       ],
     },
     {

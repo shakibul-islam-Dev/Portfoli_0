@@ -1,7 +1,7 @@
 export type ContactTopic =
   | "Frontend / React project"
   | "MERN stack project"
-  | "ASP.NET full stack project"
+  | "Full stack project"
   | "Job opportunity"
   | "Something else";
 

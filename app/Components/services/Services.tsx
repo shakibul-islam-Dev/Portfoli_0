@@ -10,7 +10,7 @@ export default function Services() {
         <PageHeader
           eyebrow="Services"
           title="What I can build with you."
-          description="Nine areas I work in, each based on things I have actually built. Each one lists the tools, the typical use cases, what you receive, and the related work."
+          description="Eight areas I work in, each based on things I have actually built. Each one lists the tools, the typical use cases, what you receive, and the related work."
         />
       </div>
 

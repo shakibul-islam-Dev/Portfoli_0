@@ -67,25 +67,8 @@ export const services: Service[] = [
     ],
   },
   {
-    id: "aspnet-full-stack-development",
-    number: "04",
-    title: "ASP.NET Full Stack Development",
-    description:
-      "Full stack work on the ASP.NET platform, the ground I work on in my current role.",
-    tools: ["ASP.NET"],
-    useCases: [
-      "Business web applications",
-      "Interface plus server-side delivery",
-    ],
-    deliverables: [
-      "Full stack features from interface to server",
-      "Frontend quality carried through the whole stack",
-    ],
-    note: "This is my current day-to-day role at Aerosol IO Limited. Project write-ups will follow the work; ask me about it.",
-  },
-  {
     id: "responsive-ui-development",
-    number: "05",
+    number: "04",
     title: "Responsive UI Development",
     description:
       "Layouts designed to work on small screens first and scale up gracefully.",
@@ -108,7 +91,7 @@ export const services: Service[] = [
   },
   {
     id: "api-integration",
-    number: "06",
+    number: "05",
     title: "API Integration",
     description:
       "Wiring interfaces to REST APIs and third-party services, including payment gateways such as Stripe.",
@@ -132,7 +115,7 @@ export const services: Service[] = [
   },
   {
     id: "dashboard-admin-panel-development",
-    number: "07",
+    number: "06",
     title: "Dashboard & Admin Panel Development",
     description:
       "Admin interfaces with consistent forms, listings, and status flows.",
@@ -156,7 +139,7 @@ export const services: Service[] = [
   },
   {
     id: "performance-optimization",
-    number: "08",
+    number: "07",
     title: "Performance Optimization",
     description:
       "Making React applications feel quick by shipping less and rendering smarter.",
@@ -179,7 +162,7 @@ export const services: Service[] = [
   },
   {
     id: "ui-implementation-from-design",
-    number: "09",
+    number: "08",
     title: "UI Implementation from Design",
     description:
       "Faithful, responsive React builds from Figma designs.",

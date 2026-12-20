@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const technologies = [
   "React.js", "TypeScript", "JavaScript", "Tailwind CSS", "Redux Toolkit",
-  "ASP.NET", "Node.js", "Express.js", "MongoDB", "Stripe", "Figma",
+  "Node.js", "Express.js", "MongoDB", "Stripe", "Figma",
 ];
 
 const whatIDo = [
@@ -31,9 +31,9 @@ const whatIDo = [
   },
   {
     no: "03",
-    title: "ASP.NET Full Stack Development",
-    text: "Carrying frontend care through the whole stack.",
-    items: ["Full stack application features", "Interface and server working as one"],
+    title: "Responsive UI Development",
+    text: "Layouts designed for small screens first, then scaled up gracefully.",
+    items: ["Mobile-friendly layouts", "Cross-browser verification", "Design-to-code implementation"],
   },
 ];
 
@@ -52,7 +52,7 @@ const ecosystem = [
   { no: "05", title: "Testing & quality", text: "Tested, reviewed and consistent interfaces.", tools: "Testing Library / Cross-browser testing" },
   { no: "06", title: "Integrations", text: "Data-driven screens and payment flows.", tools: "REST APIs / Stripe / Postman" },
   { no: "07", title: "Backend", text: "APIs behind a React frontend.", tools: "Node.js / Express.js / MongoDB" },
-  { no: "08", title: "ASP.NET", text: "Full stack applications on ASP.NET.", tools: "ASP.NET / C#" },
+  { no: "08", title: "Workflow & tools", text: "Predictable delivery with Git and managed hosting.", tools: "Git / GitHub / Vercel / Postman" },
 ];
 
 const works = [
@@ -73,7 +73,7 @@ const whyMe = [
   { no: "01", title: "I work well in teams", text: "Agile workflows, collaboration, code reviews and clear communication." },
   { no: "02", title: "Design arrives intact", text: "I translate designs into responsive React applications without losing intent." },
   { no: "03", title: "The integrations are handled", text: "REST APIs, third-party services and payment gateways such as Stripe." },
-  { no: "04", title: "Frontend depth, full stack range", text: "React and TypeScript depth, with Node, MongoDB and ASP.NET across the stack." },
+  { no: "04", title: "Frontend depth, full stack range", text: "React and TypeScript depth, with Node.js, Express.js and MongoDB across the stack." },
 ];
 
 function SectionTitle({ no, label, title }: { no: string; label: string; title: string }) {
@@ -105,7 +105,7 @@ export default function Home() {
             <p className="mt-6 max-w-2xl text-base leading-8 text-foreground/70 sm:text-lg">
               I build modern, responsive web applications with React and TypeScript — reusable components,
               careful state, and clean API integration — and I work across the full stack with Node.js,
-              MongoDB and ASP.NET.
+              Express.js and MongoDB.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/works" className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background hover:opacity-85">View my work</Link>
@@ -131,14 +131,14 @@ export default function Home() {
             <Reveal>
               <p className="text-base leading-8 text-foreground/70">
                 I&apos;m Shakibul, a full-stack developer from Dhaka, Bangladesh. I build responsive,
-                component-driven web applications and work across the stack with React, Node.js, MongoDB
-                and ASP.NET.
+                component-driven web applications and work across the stack with React, Node.js, Express.js
+                and MongoDB.
               </p>
             </Reveal>
             <Reveal delay={100} className="grid grid-cols-2 gap-4">
               <div className="rounded-xl border border-foreground/10 p-5"><p className="text-sm text-foreground/55">Core focus</p><p className="mt-2 text-xl font-semibold">React / Next.js</p></div>
               <div className="rounded-xl border border-foreground/10 p-5"><p className="text-sm text-foreground/55">Key projects</p><p className="mt-2 text-xl font-semibold">4+</p></div>
-              <div className="rounded-xl border border-foreground/10 p-5"><p className="text-sm text-foreground/55">Backend</p><p className="mt-2 text-xl font-semibold">Node / ASP.NET</p></div>
+              <div className="rounded-xl border border-foreground/10 p-5"><p className="text-sm text-foreground/55">Backend</p><p className="mt-2 text-xl font-semibold">Node / Express</p></div>
               <div className="rounded-xl border border-foreground/10 p-5"><p className="text-sm text-foreground/55">Location</p><p className="mt-2 text-xl font-semibold">Dhaka, BD</p></div>
             </Reveal>
           </div>
